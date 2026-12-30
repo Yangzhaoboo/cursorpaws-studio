@@ -1,0 +1,30 @@
+{
+  "name": "抱抱猫与小鲶鱼",
+  "tagline": "把可爱留在指针里",
+  "description": "白色小猫负责日常指路，抱抱猫出现在上下拉伸时，小鲶鱼会在链接上手舞足蹈。",
+  "badge": "原来这套",
+  "accent": "#E56779",
+  "accentSoft": "#FCE8EB",
+  "order": 10,
+  "preview": "preview.png",
+  "hint": "个性化日常使用。如果觉得挡字，写笔记时切到「墨点」即可。",
+  "roles": {
+    "Arrow": "files/Normal.ani",
+    "Help": "files/Help.cur",
+    "AppStarting": "files/Working.ani",
+    "Wait": "files/Busy.ani",
+    "Crosshair": "files/Precision.cur",
+    "IBeam": "files/Text.ani",
+    "NWPen": "files/Handwriting.cur",
+    "No": "files/Unavailable.cur",
+    "SizeNS": "files/Vertical.ani",
+    "SizeWE": "files/Horizontal.ani",
+    "SizeNWSE": "files/Diagonal1.cur",
+    "SizeNESW": "files/Diagonal2.cur",
+    "SizeAll": "files/Move.cur",
+    "UpArrow": "files/Alternate.cur",
+    "Hand": "files/Link.ani",
+    "Pin": "files/Pin.cur",
+    "Person": "files/Person.cur"
+  }
+}

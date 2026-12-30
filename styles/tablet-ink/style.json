@@ -1,0 +1,30 @@
+{
+  "name": "墨点 · 数位板笔记",
+  "tagline": "不挡笔迹，落笔更准",
+  "description": "为写笔记专门准备的极简光标：细线空心环 + 小墨点，高对比、无动画，静下来不打扰思路。",
+  "badge": "数位板推荐",
+  "accent": "#238B98",
+  "accentSoft": "#E3F4F4",
+  "order": 20,
+  "preview": "preview.png",
+  "hint": "写笔记建议 28–40 px。空心环只勾边、不填色，墨点标出笔尖，不容易遮住字迹。",
+  "roles": {
+    "Arrow": "files/ink_dot.cur",
+    "Help": "files/ink_dot.cur",
+    "AppStarting": "%SystemRoot%\\Cursors\\aero_working.ani",
+    "Wait": "%SystemRoot%\\Cursors\\aero_busy.ani",
+    "Crosshair": "files/ink_precision.cur",
+    "IBeam": "files/ink_text.cur",
+    "NWPen": "files/ink_dot.cur",
+    "No": "%SystemRoot%\\Cursors\\aero_unavail.cur",
+    "SizeNS": "%SystemRoot%\\Cursors\\aero_ns.cur",
+    "SizeWE": "%SystemRoot%\\Cursors\\aero_ew.cur",
+    "SizeNWSE": "%SystemRoot%\\Cursors\\aero_nwse.cur",
+    "SizeNESW": "%SystemRoot%\\Cursors\\aero_nesw.cur",
+    "SizeAll": "%SystemRoot%\\Cursors\\aero_move.cur",
+    "UpArrow": "files/ink_dot.cur",
+    "Hand": "files/ink_dot.cur",
+    "Pin": "files/ink_dot.cur",
+    "Person": "files/ink_dot.cur"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "我的新指针",
+  "tagline": "一句话说说它的气质",
+  "description": "这里写卡片上显示的简短介绍：适合什么场景、有什么特点。",
+  "badge": "自制",
+  "accent": "#C56A9A",
+  "accentSoft": "#F7E8F1",
+  "order": 40,
+  "preview": "preview.png",
+  "pointer": "pointer.png",
+  "hint": "这里写右侧搭配小贴士，例如推荐在多大的像素范围使用。",
+  "roles": {
+    "Arrow": "files/arrow.cur",
+    "Help": "files/help.cur",
+    "AppStarting": "files/working.ani",
+    "Wait": "files/busy.ani",
+    "Crosshair": "files/crosshair.cur",
+    "IBeam": "files/text.cur",
+    "NWPen": "files/pen.cur",
+    "No": "files/unavailable.cur",
+    "SizeNS": "files/size_ns.cur",
+    "SizeWE": "files/size_we.cur",
+    "SizeNWSE": "files/size_nwse.cur",
+    "SizeNESW": "files/size_nesw.cur",
+    "SizeAll": "files/move.cur",
+    "UpArrow": "files/up.cur",
+    "Hand": "files/link.ani",
+    "Pin": "files/pin.cur",
+    "Person": "files/person.cur"
+  }
+}

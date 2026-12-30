@@ -1,0 +1,14 @@
+样式：抱抱猫与小鲶鱼（catfish）
+来源：用户提供的《普通的鼠标指针 V1.5》压缩包 / 安装后的个性化替换版。
+
+基础整套光标来自安装文件（Normal.ani、Working.ani、Busy.ani、Text.ani、Horizontal.ani 以及 32px 静态辅助光标）。
+另外套用了原包中的两个官方替换件：
+  1) 替换件\上下拉伸\Vertical （1）.ani  → 本目录 files\Vertical.ani（两只白猫抱抱，用于上下拉伸）
+  2) 替换件\点击\Link（2）.ani          → 本目录 files\Link.ani（黄色小鲶鱼，用于链接手型）
+原包中的 Link（1）.ani 与安装文件 Link.ani 像素相同、仅热点略调，没有单独采用。
+
+原包作者说明：鼠标指针免费发布，工程文件可用于二创/学习，请勿用于商业、违法用途；传播请声明原作者。本工具仅为本地个人使用整理，不主张对原素材拥有版权。
+
+关键文件 SHA-256（与套用时一致）：
+Vertical.ani  C047A10A09D9D7EF7E7FEC8065AC9DD883EB1CA317E6CA01D6137F2FDF830C78
+Link.ani      01CB9DCF20D2CBF3E545380395A12F3E8EE78A4511D80A1C12C5759B8DEFE97E
