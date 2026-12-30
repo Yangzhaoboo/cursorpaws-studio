@@ -1,0 +1,15 @@
+# Local build output
+source/windows/bin/
+source/windows/obj/
+.vs/
+*.user
+*.suo
+
+# Python
+__pycache__/
+*.pyc
+
+# Windows / editor noise
+Thumbs.db
+Desktop.ini
+.DS_Store
